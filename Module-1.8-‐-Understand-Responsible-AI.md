@@ -8,4 +8,3 @@
 | **Inclusiveness**                | AI should empower everyone and engage people.                                                    | - Benefit all parts of society regardless of physical ability, gender, orientation, ethnicity, etc.         |
 | **Transparency**                 | AI should be understandable.                                                                     | - Users should know the purpose, workings, and limitations of the system.                                    |
 | **Accountability**               | People should be accountable for AI systems.                                                     | - Work within governance and organizational principles to meet ethical and legal standards.                  |
-
