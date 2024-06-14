@@ -1,0 +1,1 @@
+Binary classification is a supervised machine learning technique used to predict one of two possible labels (true/false or 0/1). It involves training, validating, and evaluating models through multiple iterations.
