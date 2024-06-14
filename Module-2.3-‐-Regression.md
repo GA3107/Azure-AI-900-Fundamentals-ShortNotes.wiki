@@ -46,7 +46,7 @@ This table now includes concrete examples of \( x \) (temperature) and \( y \) (
 
 
 
-### Example: Predicting Ice Cream Sales Based on Temperature
+ Example: Predicting Ice Cream Sales Based on Temperature
 
 1. **Understanding the Problem:**
    - **Goal:** Predict how many ice creams will be sold based on the temperature.
