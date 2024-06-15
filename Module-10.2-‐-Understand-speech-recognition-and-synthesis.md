@@ -1,0 +1,14 @@
+| **Speech Recognition**                                         | **Details**                                                                                                                                                 |
+|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Function**                                                   | Converts spoken language into text data that can be processed electronically.                                                                               |
+| **Input**                                                      | Recorded voice in audio files or live audio captured from microphones.                                                                                      |
+| **Models Used**                                                | - **Acoustic Model:** Converts audio signals into phonemes (distinct units of sound).<br>- **Language Model:** Maps phonemes to words using statistical algorithms. |
+| **Applications**                                               | - Providing closed captions for videos.<br>- Creating transcripts of meetings or phone calls.<br>- Automating note-taking and data input.                      |
+
+| **Speech Synthesis**                                           | **Details**                                                                                                                                                 |
+|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Function**                                                   | Generates spoken language from text data, enabling vocalized output.                                                                                         |
+| **Process**                                                    | - Tokenizes text into individual words.<br>- Assigns phonetic sounds to words.<br>- Converts phonetic transcription into audio phonemes.<br>- Applies voice settings. |
+| **Applications**                                               | - Providing spoken responses to user queries.<br>- Creating interactive voice menus.<br>- Reading aloud emails or text messages in hands-free environments.       |
+
+Speech recognition and synthesis technologies enhance user interaction by enabling devices and applications to process and produce spoken language effectively, supporting various use cases from accessibility aids to automated systems and entertainment applications.
