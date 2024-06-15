@@ -1,0 +1,10 @@
+| **Topic**              | **Description**                                                                                                                                               |
+|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **OCR Definition**     | The capability for AI to process words in images into machine-readable text.                                                                                    |
+| **Application Focus**  | Detect text in images and convert it into a text-based data format for storage, printing, or further processing/analysis.                                       |
+| **Uses of OCR**        | - Automates text processing, improving speed and efficiency by removing manual data entry.                                                                       |
+|                        | - Recognizes printed and handwritten text in images.                                                                                                             |
+| **Scenarios**          | - Note taking                                                                                                                                                    |
+|                        | - Digitizing medical records or historical documents                                                                                                             |
+|                        | - Scanning checks for bank deposits                                                                                                                              |
+|                        | - Reading text from road signs, advertisements, or writing on a chalkboard                                                                                       |
