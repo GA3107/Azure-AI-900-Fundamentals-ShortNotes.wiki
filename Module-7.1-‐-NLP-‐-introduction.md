@@ -1,0 +1,8 @@
+| **Topic**                         | **Description**                                                                                                                                                       |
+|-----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Natural Language Processing (NLP)** | Area of AI that deals with understanding and responding to written or spoken language.                                                                                  |
+| **Text Analysis**                 | NLP processes that extract information from unstructured text.                                                                                                         |
+| **Applications of NLP**           | - **Social Media Feed Analyzer**: Detects sentiment for a product marketing campaign.                                                                                  |
+|                                   | - **Document Search Application**: Summarizes documents in a catalog.                                                                                                  |
+|                                   | - **Brand and Company Name Extractor**: Extracts brands and company names from text.                                                                                   |
+| **Azure AI Language**             | Cloud-based service for understanding and analyzing text, offering features such as sentiment analysis, key phrase identification, text summarization, and conversational language understanding. |
