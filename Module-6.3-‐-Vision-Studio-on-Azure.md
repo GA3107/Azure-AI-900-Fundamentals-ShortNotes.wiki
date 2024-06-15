@@ -1,0 +1,15 @@
+| **Topic**                            | **Description**                                                                                                                                                       |
+|--------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Resource Types for Azure AI Vision**| - **Azure AI Vision**: Specific resource for vision services, used for separate utilization and cost tracking.                                                         |
+|                                      | - **Azure AI Services**: General resource including multiple AI services (Vision, Language, Speech), used for simplifying administration and development.             |
+| **Ways to Use Azure AI Vision's Read API** | - **Vision Studio**: Graphical user interface, no coding required.                                                                                                    |
+|                                      | - **REST API**: Programmatic access to the Read API.                                                                                                                  |
+|                                      | - **SDKs**: Software Development Kits available in Python, C#, and JavaScript.                                                                                        |
+| **Azure AI Vision Studio**           | - Access to Azure AI Vision APIs through a graphical interface.                                                                                                       |
+|                                      | - Requires an Azure AI services resource as the default resource.                                                                                                     |
+| **Using Vision Studio**              | - **Home Page**: Select Optical Character Recognition and Extract text from images tile to use the Read OCR engine.                                                   |
+|                                      | - **Usage Costs**: Resource incurs usage costs when returning results.                                                                                                |
+|                                      | - **Image Analysis**: Analyzes images for features like people, text, and objects, marking them with bounding boxes.                                                  |
+| **Results Returned**                 | - **JSON Format**: Raw results include bounding box locations and detected text.                                                                                      |
+|                                      | - **Attributes**: Correspond to what the machine detects in the bounding boxes.                                                                                       |
+|                                      | - **Examples in Vision Studio**: Provides OCR examples, but building an OCR application requires working with SDK or REST API.                                        |
